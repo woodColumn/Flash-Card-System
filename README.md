@@ -130,7 +130,7 @@ Would you like to view cards, test, or exit?
 
 ### Testing
 
-To initiate a test, type "test" (A test cannot be initiated unless the current flash card set has at least one flash card)
+To initiate a test, type "test" (A test cannot be initiated unless the current flash card set has at least one flash card). 
 After this, you will be prompted with 2 or 3 test options that can be enabled by typing "yes" or disabled by typing "no"
 - "Randomize order" asks the card questions in a random order if enabled, and in added order if disabled
 - "Show answers" shows the correct answer upon an incorrect user answer if enabled, and does not if disabled
@@ -183,9 +183,9 @@ Would you like to view cards, test, or exit?
 
 ## Roadmap
 
-- [X] Ability to “favorite” certain cards and only study those (IMPLEMENTED)
+- [X] Ability to “favorite” certain cards and only study those
 - [ ] Ability to switch files within program
-- [X] Randomized question display order (IMPLEMENTED)
+- [X] Randomized question display order
 - [ ] Way to organize cards based on number of times gotten incorrect/correct or ratio
 
 ## Author
