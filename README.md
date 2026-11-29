@@ -26,15 +26,15 @@ Upon starting the program, the user inputs a flash card set name. If a matching 
 - Compile main.java
 
 ```bash
-git clone https://github.com/woodColumn/FlashCard
-cd FlashCard
+git clone https://github.com/woodColumn/Flash-Card-System
+cd Flash-Card-System
 Javac FlashCard
 Javac main
 ```
 
 ## Usage
 
-To start the program, execute the main java file (java main)
+To start the program, execute the main java file
 
 ```bash
 java main
@@ -56,8 +56,11 @@ yes
 If you have already made a file, you should get this confirmation message
 
 ```bash
-
+<your flash card set name> found
 ```
+
+If you have already made a set and are getting the error message, you may be mispelling it. Look in the Flash-Card-System folder. Each existing flash card set has a corresponding file with the format (flash card set name).txt
+
 After this step, you will enter the main menu. From here you can choose to enter the viewing menu, take a test, or quit the program.
 To quit the program, simply type "exit". 
 Data is saved to the file every time a change is made, so typing exit is not necessary to save the flash card data.
