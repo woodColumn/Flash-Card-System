@@ -17,6 +17,7 @@ Upon starting the program, the user inputs a flash card set name. If a matching 
 - **Language:** Java
 - **Libraries:** BufferedReader, FilefReader, BufferedWriter, FileWriter, IOException, File, ArrayList
 - **External tools:** Github
+- **Data storage:** csv files in Flash-Card-System folder
 
 ## Setup
 
@@ -28,8 +29,8 @@ Upon starting the program, the user inputs a flash card set name. If a matching 
 ```bash
 git clone https://github.com/woodColumn/Flash-Card-System
 cd Flash-Card-System
-Javac FlashCard
-Javac main
+Javac FlashCard.java
+Javac main.java
 ```
 
 ## Usage
