@@ -150,22 +150,22 @@ After this, the test will begin. Each card that is being tested on will display 
 In the example below, randomize order and show answers are both enabled
 
 ```bash
-<card #2 question>
+<card 2 question>
 <user input (correct answer)>
 
 Correct !
 
-<card #1 question>
+<card 1 question>
 <user input (correct answer)>
 
 Correct !
 
-<card #3 question>
+<card 3 question>
 <user input (incorrect answer)>
 
 Incorrect !
 
-Correct Answer: <card #3 answer>
+Correct Answer: <card 3 answer>
 ```
 After the test has finished, the results are displayed and the user returns to the main menu
 
