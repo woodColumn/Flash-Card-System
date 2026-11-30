@@ -185,7 +185,7 @@ Would you like to view cards, test, or exit?
 ## Roadmap
 
 - [X] Ability to “favorite” certain cards and only study those
-- [ ] Ability to switch files within program
+- [ ] Ability to switch flash card sets within program
 - [X] Randomized question display order (Ended up as part of the MVP)
 - [ ] Way to organize cards based on number of times gotten incorrect/correct or ratio
 
