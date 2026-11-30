@@ -10,7 +10,7 @@ In high school, I used Quizlet extensively, which is a website that allows users
 
 Upon starting the program, the user inputs a flash card set name. If a matching file is found, it is read. If the file is not found, the user has the option to create a new file with that name. The program uses a Java Arraylist of Card objects to keep track of cards. It allows the user to take a test where they answer these cards. They have the option to enable random order, only favorites, and the displaying of answers upon getting a question wrong. After each question they are told if they were right or not. At the end of the test they are given their score. The user is also able to display all current card information and edit, add, or remove cards. Every time the information contained by a flash card changes, the set's corresponding file is updated. Each card contains a question, answer, the number of times the user has gotten the question wrong, the number of times the user has gotten the question right, and whether or not the user has marked the card as favorite.
 
-![System diagram](Flowchart.drawio.png)
+![System diagram](System_Diagram.png)
 
 ## Tech Stack
 
