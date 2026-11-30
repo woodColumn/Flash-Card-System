@@ -1,6 +1,6 @@
-# Flash Card system
+# Flash-Card-System
 
-Lets user manage and save flashcards, as well as use them to study.
+Lets user manage and save flashcards in different sets, as well as take a test with them.
 
 ## The Problem
 
